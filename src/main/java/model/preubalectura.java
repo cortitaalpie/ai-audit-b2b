@@ -1,3 +1,7 @@
+package model;
+
+import config.conexionDB;
+
 import java.sql.Connection;
 import java.sql.Statement;
 import java.sql.ResultSet;
@@ -6,7 +10,7 @@ import java.sql.SQLException;
 public class preubalectura {
     public static void main(String[] args) {
 
-        // 1. Definimos la consulta de selección para tu tabla del lunes
+        // 1. Definimos la consulta de selección para tu view.tabla del lunes
         String sql = "SELECT id, operacion_ia, tokens_consumidos, estatus FROM auditoria_ia;";
 
         // 2. Pedimos la conexión activa a tu clase Singleton del martes

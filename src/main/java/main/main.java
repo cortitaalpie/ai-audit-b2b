@@ -1,9 +1,14 @@
-import javax.swing.*;
+package main;
+
 import java.awt.*;
 import java.sql.Connection;
 
 import com.formdev.flatlaf.FlatDarkLaf;
-import com.formdev.flatlaf.FlatLaf;
+import config.conexionDB;
+import view.myframe;
+import view.panelizquierdo;
+import view.tabla;
+import view.window2;
 
 public class main {
 

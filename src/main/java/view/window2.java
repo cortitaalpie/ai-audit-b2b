@@ -1,3 +1,7 @@
+package view;
+
+import dao.empresaDAO;
+
 import javax.swing.*;
 import java.awt.*;
 import java.awt.event.ActionEvent;
